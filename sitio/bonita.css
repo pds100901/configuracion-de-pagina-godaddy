@@ -1,0 +1,163 @@
+/* ===== De Shopping con Pau: brand kit aplicado a la tienda. Va después de estilo.css ===== */
+@font-face{font-family:Allura;src:url(letras/allura-latin-400-normal.woff2) format("woff2");font-display:swap}
+@font-face{font-family:Caveat;font-weight:700;src:url(letras/caveat-latin-700-normal.woff2) format("woff2");font-display:swap}
+:root{--fondo:#F7EFE9;--tinta:#1A1A1A;--fucsia:#D81B60;--chicle:#FF9EB5;--nube:#F7D4D2;--sol:#FFE29A;--firma:Allura,"Snell Roundhand",cursive;--mano:Caveat,"Bradley Hand",cursive;
+--hot:#D81B60;--p1:#FCEAE8;--p2:#F7D4D2;--g1:#FFF3D1;--g2:#FFE29A;--line:#F3C9CB;--ra:16px}
+body{background:#fff}
+/* onditas al inicio y al final de cada banda de color */
+#root .hero,#root .gxpromo,#root .how,#root footer{position:relative}
+#root .gxpromo:before,#root .how:before,#root footer:before,#root .gxpromo:after,#root .how:after{content:""!important;display:block!important;position:absolute;left:0;right:0;height:16px;width:auto;background:radial-gradient(circle at 50% 100%,var(--banda) 15.5px,transparent 16px) 50% 0/32px 16px repeat-x;top:-15px;bottom:auto;opacity:1;animation:none;transform:none;border-radius:0;pointer-events:none}
+#root .gxpromo:after,#root .how:after{top:auto;bottom:-15px;transform:scaleY(-1)}
+/* botones: contorno de tinta y sombra dura, solo en la acción principal */
+#root .cta,#root .gx-cta,#root .pb-btn,#root .encf .btn,#root #send,#root .uxbar .btn:first-child{background:var(--fucsia);color:#fff;border:2px solid var(--tinta);border-radius:99px;font-weight:600;box-shadow:4px 4px 0 var(--tinta);transition:transform .12s,box-shadow .12s}
+#root .cta:hover,#root .gx-cta:hover,#root .pb-btn:hover,#root .encf .btn:hover{background:var(--fucsia);transform:translate(2px,2px);box-shadow:2px 2px 0 var(--tinta)}
+#root .cta:active,#root .gx-cta:active,#root .pb-btn:active,#root .encf .btn:active{transform:translate(4px,4px);box-shadow:0 0 0 var(--tinta)}
+#root .btn{border-radius:99px;font-weight:600}
+/* cabecera */
+#root .nav{border-bottom:0}
+#root .cartbtn{background:var(--fucsia);border-radius:99px;font-weight:600}#root .cartbtn:hover{background:var(--tinta)}
+#root .burger:hover,#root .navq:hover{background:var(--nube)}
+#root .menu a{border-bottom-color:var(--nube)}#root .menu a.wa{border-radius:99px}
+#root .tsearch{padding-bottom:10px}#root .tsb{background:var(--p1);border-radius:99px}
+#root .uxq{background:var(--chicle)!important;border:0;gap:4px}
+#root .uxq button{padding:7px 0}
+#root .uxq button span{font-weight:500;padding:6px 12px;border-radius:99px}
+#root .uxq button:hover span{background:#fff;color:var(--tinta)}
+@media(max-width:360px){#root .cartbtn{padding:9px 9px;font-size:12.5px}#root .brand-mk img{height:33px}#root .nav{gap:2px}}
+/* portada */
+#root .hero{background:url(img/olas.svg) 50% 100%/max(100%,1100px) 62% no-repeat,#FBE3E2;overflow:hidden;padding-bottom:44px}
+#root .hero-in{position:relative;z-index:1;padding-top:34px}
+#root .hero h1{color:var(--tinta);font-size:clamp(43px,5.8vw,78px);line-height:1;max-width:none}
+#root .hero h1 .bn-f{display:block;font-family:var(--firma);color:var(--fucsia);font-size:1.42em;line-height:.86;letter-spacing:0;transform:rotate(-4deg);transform-origin:0 50%;margin:.26em 0 .02em .06em;white-space:nowrap;-webkit-text-stroke:.7px var(--fucsia)}
+#root .hero .lead{color:var(--tinta);margin-top:20px}
+#root .cta2{background:#fff;color:var(--tinta);border:2px solid var(--tinta);border-radius:99px;font-weight:600;padding:14px 25px}#root .cta2:hover{background:var(--sol);color:var(--tinta)}
+#root .cta{padding:14px 26px}
+#root .hero .collage{background:repeating-linear-gradient(135deg,var(--chicle) 0 18px,#ffafc2 18px 36px);border:3px solid var(--tinta);border-radius:999px 999px 28px 28px;box-shadow:9px 9px 0 var(--fucsia);aspect-ratio:1/1.13;width:min(262px,70vw);margin:44px auto 0}
+#root .collage .hero3{height:108%;inset:auto 0 0}
+.bn-d{position:absolute;pointer-events:none;background:50%/contain no-repeat}
+.hero>.bn-d{z-index:0}.collage>.bn-d{z-index:2}
+.bn-st{position:absolute;z-index:3;width:108px;height:108px;right:-46px;top:14px;transform:rotate(11deg);background:url(img/rafaga.svg) 50%/contain no-repeat;display:grid;place-items:center;text-align:center;font:400 19px/1 var(--serif);color:var(--tinta);padding:0 18px}
+@media(max-width:899px){.bn-solo{display:none}.bn-st{right:auto;left:-50px;top:4px;transform:rotate(-11deg)}}
+@media(max-width:480px){#root .hero-b{gap:12px;flex-wrap:nowrap}#root .hero-b .cta,#root .hero-b .cta2{padding:13px 0;flex:1;text-align:center;font-size:15.5px;white-space:nowrap}}
+@media(min-width:900px){#root .hero{padding-bottom:58px}#root .hero-in{padding-top:52px}#root .hero-t{padding-bottom:10px}#root .hero .collage{width:360px;margin:20px 60px 0 auto;align-self:center;box-shadow:13px 13px 0 var(--fucsia)}.bn-st{width:140px;height:140px;right:-70px;top:22px;font-size:25px}}
+/* cinta en diagonal */
+.bn-c{position:relative;z-index:4;margin:-24px -12px 0;transform:rotate(-1.4deg);background:var(--sol);border:solid var(--tinta);border-width:2px 0;overflow:hidden;white-space:nowrap;display:flex;justify-content:center;align-items:center;gap:20px;height:46px;font:400 20px/1 var(--serif);color:var(--tinta)}
+.bn-c i{flex:none;width:18px;height:18px;background:url(img/estrella.svg) 50%/contain no-repeat}
+.bn-w{overflow:hidden;padding:calc(26px + 1.3vw) 0 calc(6px + 1.3vw);margin-top:calc(-26px - 1.3vw);position:relative;z-index:4;pointer-events:none}
+/* datos rápidos */
+.fact{padding-top:14px}.fact li{position:relative;padding-left:40px}
+.fact li:before{content:"";position:absolute;left:0;top:-1px;width:29px;height:29px;background:url(img/flor-fucsia.svg) 50%/contain no-repeat}
+.fact li:nth-child(even):before{background-image:url(img/flor-chicle.svg)}
+@media(max-width:480px){.fact{gap:18px 12px;padding-left:16px;padding-right:12px}.fact li{padding-left:33px}.fact li:before{width:25px;height:25px}.fact b{font-size:15px;line-height:1.25}.fact span{font-size:14px}}
+/* aviso de descuento */
+#root .pbanner.pb2{background:var(--sol);border:3px solid var(--tinta);border-radius:28px;box-shadow:8px 8px 0 var(--fucsia);padding:24px 22px}
+#root .pbanner .pb-pill{color:#fff;background:var(--tinta);border-radius:99px;padding:3px 13px;font-weight:500}
+#root .pbanner b{font-size:clamp(28px,3.4vw,40px);line-height:1.05;margin:6px 0 4px!important}
+#root .pbanner .pb-x,#root #banner #ban-t{color:var(--tinta)}
+#root .pb-code{border:2px dashed var(--fucsia);color:var(--fucsia);border-radius:8px}
+#root .pb-btn{padding:12px 22px}
+@media(max-width:1240px){#root .pbanner.pb2{margin-left:16px;margin-right:22px}}
+@media(min-width:900px){#root .pbanner.pb2{padding:28px 34px}}
+/* títulos */
+#root .st{color:var(--tinta);font-size:clamp(35px,4.6vw,58px);line-height:1.02}
+#root .dest .st,#root #marcas .st,#root #catalogo>.st,#root .about .st{padding-bottom:15px;background:url(img/subrayado.svg) 0 100%/auto 11px no-repeat}
+#root #catalogo>.st{background-position:20px 100%}
+/* tarjetas: cada producto sobre una flor blanca */
+#root .card .ph{border:0;border-radius:24px;background:url(img/f-flor-blanca.svg) 50% 56%/88% no-repeat,var(--c,var(--nube));isolation:isolate;transition:background-size .25s ease-out}
+#root .card .ph img{mix-blend-mode:multiply;padding:22% 16% 12%}
+.card:nth-child(4n+2){--c:var(--chicle)}.card:nth-child(4n+3){--c:var(--sol)}.card:nth-child(4n+4){--c:#FFC9D5}
+#root .card:hover .ph{background-size:96%,auto}
+#root .card .price{color:var(--fucsia);font-size:19px;font-weight:700}
+#root .card .add,#root .card .avbtn,#root .setc button[class*=add],#root .setc .set-add{background:#fff;color:var(--tinta);border:2px solid var(--tinta);border-radius:99px;font-weight:600}
+#root .card .add:hover,#root .card .avbtn:hover,#root .setc .set-add:hover,#root .card .add.in,#root .card .add.on{background:var(--fucsia);border-color:var(--tinta);color:#fff}
+#root .card .tag,#root .tag{border:0;border-radius:99px;padding:3px 9px;font-weight:600}
+#root .card .tag.nw{background:var(--fucsia);transform:rotate(-4deg)}
+#root .card .fav{border-radius:50%;color:var(--fucsia)}
+/* marcas en forma de flor */
+#root .tiles{gap:12px;max-width:none}
+#root .tile,#root .tile:nth-child(n){height:auto;min-height:0;aspect-ratio:1/1;border-radius:50%;overflow:visible;background:var(--t,url(img/cat-chicle.svg)) 50%/contain no-repeat;transition:transform .25s ease-out}
+#root .tile:nth-child(2){--t:url(img/cat-mantequilla.svg)}#root .tile:nth-child(3){--t:url(img/cat-nube.svg)}#root .tile:nth-child(4){--t:url(img/cat-fucsia.svg)}
+#root .tile:hover{transform:rotate(-4deg)}
+#root .tile .tl{left:13%;right:13%;top:18%;text-align:center;font-family:var(--serif);font-weight:400;font-size:clamp(17px,2vw,26px);line-height:1}
+@media(min-width:760px){#root .tile .tl{left:21%;right:21%}}
+#root .tile .tl small{font-size:14px;margin-top:5px;color:var(--tinta)}
+#root .tile:nth-child(4) .tl,#root .tile:nth-child(4) .tl small{color:#fff}
+#root .tile .tbg{overflow:visible}
+#root .tile .tbg img{inset:auto 0 9% 0;margin:0 auto;padding:0;width:44%;height:40%;object-position:50% 100%;mix-blend-mode:normal;transform:none}
+@media(min-width:900px){#root .tiles{gap:26px}#root .tile .tl small{font-size:15px}}
+/* precios por cantidad */
+#root .promobox{background:url(img/margarita.svg) calc(100% + 36px) calc(100% + 40px)/200px no-repeat,var(--chicle);border-radius:28px;padding:30px 26px}
+#root .promobox>b{font-size:clamp(32px,3.8vw,46px);line-height:1.05}
+#root .promobox i{color:var(--tinta)}
+#root .promobox strong{color:var(--tinta);font-weight:700}
+#root .promobox .chip{background:var(--tinta);border-color:var(--tinta);border-radius:99px;font-weight:600;padding:11px 20px}
+@media(max-width:600px){#root .promobox{background-size:110px;background-position:calc(100% + 34px) calc(100% + 34px)}}
+/* sets y canastas */
+#root .setc,#root .pvc,#root .g5c{border:2px solid var(--chicle);border-radius:24px}
+#root .gxpc{border:0;border-radius:24px;background:var(--c,var(--nube));padding:20px 18px}
+#root .gxpc:nth-child(3n+2){--c:var(--sol)}#root .gxpc:nth-child(3n){--c:#FFC9D5}
+#root .gxpc b{font-size:23px;line-height:1.05}
+#root .gxpc small{color:var(--tinta)}#root .gxpc span{color:var(--tinta);font-weight:600;text-decoration:underline;text-decoration-color:var(--fucsia);text-decoration-thickness:2px;text-underline-offset:4px}
+#root .gxpc:hover{box-shadow:inset 0 0 0 2px var(--tinta)}
+/* catálogo */
+#root .bar{border-bottom-color:var(--nube)}
+#root .search,#root .bar select,#root #xf-open,#root .xfbtn,#root .srow>button{border:2px solid var(--nube);border-radius:99px}
+#root .search:focus{border-color:var(--fucsia)}
+#root .chip{border:0;background:var(--p1);border-radius:99px;font-weight:500}
+#root .chip.on{background:var(--fucsia);color:#fff}
+#root .gridmore .chip{background:var(--sol);border:2px solid var(--tinta);padding:12px 24px;font-weight:600;box-shadow:4px 4px 0 var(--tinta)}
+/* regalo */
+#root .gxpromo{--banda:var(--fucsia);background:var(--fucsia);margin-top:92px;margin-bottom:16px;overflow:visible}
+#root .gxpromo h2{color:#fff;font-size:clamp(46px,6vw,78px);line-height:.98}
+#root .gxpromo h2 .bn-f{display:inline-block;font-family:var(--firma);color:var(--sol);font-size:1.4em;line-height:.8;transform:rotate(-5deg);margin-left:.05em}
+#root .gxpromo p{color:#fff}
+#root .gxpromo .gx-cta,#root .gxpromo .gx-cta:hover{background:var(--sol);color:var(--tinta)}
+#root .btn.g{border:2px solid var(--tinta);color:var(--tinta)}
+/* encargos */
+#root .encf{border:3px solid var(--tinta);border-radius:28px;box-shadow:8px 8px 0 var(--chicle)}
+#root .encf input,#root .encf textarea,#root .cinp,#root .sheet textarea{border:2px solid #dba9ae;border-radius:14px}
+#root .encf input:focus,#root .encf textarea:focus{border-color:var(--fucsia)}
+#root .enc .enc3{display:block;width:min(290px,80%);margin:4px auto 18px;animation:none}
+#root .enc .enc3 *{animation:none}#root .enc .enc3 .p3-img{filter:none}
+@media(max-width:899px){#root .encf{margin-right:6px}}
+@media(min-width:900px){#root .enc{grid-template-rows:auto auto 1fr}#root .enc .enc3{grid-column:1;grid-row:3;width:min(400px,100%);margin:10px 0 0}}
+/* cómo funciona */
+#root .how{--banda:var(--nube);background:var(--nube);margin-top:96px;margin-bottom:16px}
+#root .step p,#root .sc span{color:#4b3d3e}
+@media(max-width:899px){#root .step{grid-template-columns:72px minmax(0,1fr)}}
+#root .step .n{width:60px;height:60px;display:grid;place-items:center;text-align:center;font-size:30px;color:var(--fucsia);background:url(img/f-flor-blanca.svg) 50%/contain no-repeat}
+#root .ship,#root .sc{border-color:#e3b2b2}
+#root .sub-t{font-size:34px}
+/* garantías */
+#root .wc{border-radius:24px;padding:20px 22px;background:var(--p1)}#root .wc:nth-child(2),#root .wc:nth-child(3){background:#FFF3D1}
+@media(max-width:759px){#root .wc:nth-child(3){background:var(--p1)}#root .wc:nth-child(4){background:#FFF3D1}}
+#root .wg{gap:14px}#root .wc p{color:#5a4b4c}
+#root .pol .pt{font-size:34px}
+/* quiénes somos: polaroid con cinta */
+#root .about .about3{background:#fff;border:3px solid var(--tinta);border-radius:0;padding:14px 14px 0;aspect-ratio:auto;overflow:visible;box-shadow:10px 10px 0 var(--fucsia);transform:rotate(-3deg);max-width:380px;width:calc(100% - 24px);margin:26px auto 14px;position:relative;display:block}
+#root .about .about3 .p3-tilt{aspect-ratio:1/1;display:flex;align-items:flex-end;overflow:hidden;border:2px solid var(--tinta);box-sizing:border-box;background:repeating-linear-gradient(135deg,var(--nube) 0 16px,var(--fondo) 16px 32px)}
+#root .about .about3:before{content:"";position:absolute;z-index:3;left:50%;top:-20px;width:116px;height:34px;margin-left:-58px;background:rgba(255,226,154,.92);transform:rotate(-4deg)}
+#root .about .about3:after{content:"Paula y Oswald";display:block;text-align:center;font:700 34px/1 var(--mano);color:var(--tinta);padding:15px 0 19px}
+#root .about .slogan{font-size:32px;color:var(--fucsia)}
+#root .vj,#root .vjl>*,#root .rv{border:0;background:var(--sol);border-radius:24px}
+#root .vj-d{color:var(--tinta)!important;font-size:26px}
+#root .pol details,#root #faq details,#root .pol details:first-of-type,#root #faq details:first-of-type{border-color:var(--line)}
+/* pie */
+#root footer{--banda:var(--tinta);margin-top:100px}
+#root footer .lg-stack{border-radius:24px}
+#root footer .ft-b b{font-family:var(--serif);font-weight:400;font-size:22px;color:var(--sol)}
+/* lista, detalle y asistente */
+#root .fab{border-radius:99px;font-weight:600;border:2px solid var(--tinta);box-shadow:4px 4px 0 var(--tinta)}
+#root .sheet .panel{border-radius:28px 28px 0 0}#root .sheet h2{font-size:38px}
+.pd-price,.pd .price,#pd .price{color:var(--fucsia)!important}
+.pd-te .te{background:var(--sol)!important;color:var(--tinta)!important;border-radius:99px!important}
+.pd-add,.pd-btns button,.pd-btns a,.pd-wa{border-radius:99px!important}
+@media(prefers-reduced-motion:reduce){#root .card .ph,#root .tile,#root .cta{transition:none}}
+/* nombres de marca dentro de la parte ancha de la flor */
+#root .tile .tl,#root .tile:nth-child(n) .tl{top:23%;left:20%;right:20%}
+#root .tile .tbg img{height:36%;mix-blend-mode:multiply}
+#root .tile:nth-child(4) .tbg img{mix-blend-mode:normal}
+@media(max-width:759px){#root .tile .tl{font-size:16.5px}#root .tile .tl small{margin-top:3px}#root .tile .tbg img{height:34%}}
+/* "Ver todo": flor fucsia con centro blanco, para que las fotos con fondo blanco se fundan */
+#root .tile:nth-child(4) .tl{color:var(--fucsia)}#root .tile:nth-child(4) .tl small{color:var(--tinta)}
+#root .tile:nth-child(4) .tbg img{mix-blend-mode:multiply}
