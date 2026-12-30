@@ -4,7 +4,7 @@ Tienda de https://www.deshoppingconpau.com
 
 ## Carpetas
 
-- `sitio/`: la tienda con el diseño nuevo, según el brand kit. **Todavía no está publicada.**
+- `sitio/`: la tienda con el diseño nuevo, según el brand kit. **Es la que está publicada desde el 30 de diciembre de 2026 (UTC).**
 - `original/`: copia de la página publicada antes del cambio, para poder volver atrás.
 - `vistas/`: imágenes del diseño nuevo en teléfono y computadora.
 - `cloudflare/`: configuración de la publicación, anotada como referencia (`worker.js`, `_headers`) y la lista de archivos publicados.
@@ -19,8 +19,9 @@ Todo el diseño está en `sitio/bonita.css` y `sitio/bonita.js`, más los dibujo
 
 y abrir http://localhost:8765
 
-## Antes de publicar
+## Al publicar cambios
 
-- La página publicada tiene una página de error (`/404`) que no está en esta copia. Hay que conservarla, y revisar si existen `reloj.txt` o `assets/`.
+- Publicar todo el contenido de `sitio/`, incluidos `404.html` y `reloj.txt`.
 - Mantener en Cloudflare: `html_handling: auto-trailing-slash`, `not_found_handling: 404-page`, `run_worker_first: ["/"]`, binding `ASSETS`.
 - En `cloudflare/_headers`, cambiar `<nombre>` por la dirección workers.dev real.
+- Para volver al diseño anterior: en Cloudflare, Workers, `pau`, Deployments, volver a la versión que empieza con `f27246ea`. La versión nueva empieza con `63cf1298`.
