@@ -33,7 +33,8 @@ y abrir http://localhost:8765
 
 ## Versiones en Cloudflare (Workers, `pau`, Deployments)
 
-- `aa16f316`: publicada. Diseño del artefacto, optimizada, con el regalo en 3D y 10 desodorantes con foto retocada (luego reemplazadas por las oficiales).
+- `f7a00bb5`: publicada. Diseño del artefacto, optimizada, regalo en 3D y fotos oficiales de los desodorantes.
+- `aa16f316`: Diseño del artefacto, optimizada, con el regalo en 3D y 10 desodorantes con foto retocada.
 - `a91b183b`: diseño blanco anterior, optimizada, con el regalo en 3D.
 - `f27246ea`: la original sin cambios. Volver a esta deshace todo.
 - `63cf1298`: el rediseño colorido.
