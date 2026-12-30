@@ -16,3 +16,15 @@
   Cache-Control: no-store
 https://<nombre>.workers.dev/*
   X-Robots-Tag: noindex
+/app.js
+  Cache-Control: public, max-age=31536000, immutable
+/pau.js
+  Cache-Control: public, max-age=31536000, immutable
+/ux.js
+  Cache-Control: public, max-age=31536000, immutable
+/estilo.css
+  Cache-Control: public, max-age=31536000, immutable
+/pau.css
+  Cache-Control: public, max-age=31536000, immutable
+/regalo3d.js
+  Cache-Control: public, max-age=31536000, immutable

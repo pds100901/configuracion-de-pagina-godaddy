@@ -1,0 +1,1 @@
+{"name":"optimizar-tienda","private":true,"type":"module","scripts":{"optimizar":"node optimizar.mjs"},"dependencies":{"esbuild":"^0.28.2","sharp":"^0.35.6","three":"^0.170.0"}}

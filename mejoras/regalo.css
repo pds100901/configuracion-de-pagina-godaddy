@@ -1,0 +1,25 @@
+.gxpk{background:radial-gradient(circle at 50% 36%,#fffdfb 0%,#fdeef2 52%,#f7d3df 100%)}
+.gxpk:before{display:none}
+.gxpk>.gb-t{top:46%}
+.g3{position:absolute;inset:0;width:100%;height:100%;touch-action:none;cursor:grab;opacity:0}
+.g3-t{position:absolute;left:50%;transform:translateX(-50%);bottom:calc(env(safe-area-inset-bottom,0px) + 34px);width:min(86vw,340px);display:flex;flex-direction:column;gap:8px;pointer-events:none}
+.g3-t .gb-t,.g3-t .gb-sub,.g3-t .gxpk-act{position:static}
+.g3-t .gxpk-act{pointer-events:auto;margin-top:6px}
+.g3-t .gxpk-act[hidden]{display:none}
+.gxpk-skip,.gxpk-snd{z-index:5}
+.gxpk-skip[hidden]{display:none}
+/* los productos caen en la canasta con peso y se quedan quietos */
+@media (prefers-reduced-motion:no-preference){
+.gx-pi{animation:none}
+.gx-pi.nw{animation:gxcae .95s both}
+.gx-pi.nw img{animation:gxsombra .95s both;animation-delay:inherit}
+}
+@keyframes gxcae{
+0%{transform:translate(-50%,-50%) translateY(-260px) rotate(calc(var(--r,0deg) - 26deg)) scale(1.28);opacity:0;animation-timing-function:cubic-bezier(.5,0,.9,.55)}
+12%{opacity:1}
+52%{transform:translate(-50%,-50%) rotate(var(--r,0deg)) scale(1,.95);animation-timing-function:cubic-bezier(.15,.6,.4,1)}
+68%{transform:translate(-50%,-50%) translateY(-20px) rotate(calc(var(--r,0deg) + 4deg)) scale(1.03);animation-timing-function:cubic-bezier(.6,0,.85,.5)}
+82%{transform:translate(-50%,-50%) rotate(calc(var(--r,0deg) - 1deg)) scale(1,.98);animation-timing-function:ease-out}
+90%{transform:translate(-50%,-50%) translateY(-4px) rotate(var(--r,0deg))}
+100%{transform:translate(-50%,-50%) rotate(var(--r,0deg));opacity:1}}
+@keyframes gxsombra{0%{filter:drop-shadow(0 60px 22px rgba(120,40,80,.12))}52%,82%,100%{filter:drop-shadow(0 7px 6px rgba(120,40,80,.32))}68%{filter:drop-shadow(0 16px 10px rgba(120,40,80,.22))}}
