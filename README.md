@@ -4,9 +4,10 @@ Tienda de https://www.deshoppingconpau.com
 
 ## Carpetas
 
-- `original/`: la página con su diseño original. No se toca a mano: es la base.
-- `mejoras/`: lo que se le agrega a la original. Hoy, la animación 3D de «Arma tu regalo» (`regalo3d.js`, `regalo-carga.js`, `regalo.css`).
-- `herramientas/`: el programa que arma la versión rápida.
+- `artefacto/`: la página con el diseño rosado y verde del artefacto de Claude (28-12-2026), ya sin depender de Claude y sin el panel ni la lista de códigos de descuento. No se toca a mano: es la base.
+- `original/`: la base anterior (diseño blanco), guardada por si acaso.
+- `mejoras/`: lo que se le agrega a la original. Hoy, la animación 3D de «Arma tu regalo» (`regalo3d.js`, `regalo-carga.js`, `regalo.css`) y las fotos de producto mejoradas (`fotos/`, cada una con el nombre de la foto que reemplaza).
+- `herramientas/`: el programa que arma la versión rápida y `retoque.py`, que limpia fotos tomadas a mano.
 - `sitio/`: **lo que está publicado.** Lo genera el programa; no editar a mano.
 - `cloudflare/`: configuración de la publicación, como referencia.
 - `diseno-nuevo/` y `diseno-nuevo-vistas/`: el rediseño colorido que no se usó, guardado por si acaso.
@@ -15,7 +16,7 @@ Tienda de https://www.deshoppingconpau.com
 
     cd herramientas && npm install && node optimizar.mjs
 
-Toma `original/`, aligera fotos y código, no baja imágenes que no se ven y agrega `mejoras/`. El aspecto no cambia. Si falta alguna foto o letra, se detiene y avisa.
+Toma `artefacto/`, aligera fotos y código, no baja imágenes que no se ven y agrega `mejoras/`. El aspecto no cambia. Si falta alguna foto o letra, se detiene y avisa.
 
 ## Ver la página en la computadora
 
@@ -32,6 +33,7 @@ y abrir http://localhost:8765
 
 ## Versiones en Cloudflare (Workers, `pau`, Deployments)
 
-- `a91b183b`: publicada. Diseño original, optimizada, con el regalo en 3D.
+- `aa16f316`: publicada. Diseño del artefacto, optimizada, con el regalo en 3D y 10 desodorantes con foto retocada.
+- `a91b183b`: diseño blanco anterior, optimizada, con el regalo en 3D.
 - `f27246ea`: la original sin cambios. Volver a esta deshace todo.
 - `63cf1298`: el rediseño colorido.
